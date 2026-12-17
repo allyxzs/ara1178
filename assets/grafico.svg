@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" role="img" aria-label="Support coverage by area">
+<rect width="880" height="480" fill="#12240a"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#f2ffe0">ARA 1178 — Support coverage by area (%)</text>
+<text x="40" y="110" font-family="monospace" font-size="17" fill="#e2f5c4">health</text>
+<rect x="220" y="86" width="301.0" height="36" rx="10" fill="#a3e635"/>
+<text x="533.0" y="110" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">70% Carla · 1 people</text>
+<text x="40" y="182" font-family="monospace" font-size="17" fill="#e2f5c4">emotional</text>
+<rect x="220" y="158" width="344.0" height="36" rx="10" fill="#a3e635"/>
+<text x="576.0" y="182" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">80% Ana · 2 people</text>
+<text x="40" y="254" font-family="monospace" font-size="17" fill="#e2f5c4">work</text>
+<rect x="220" y="230" width="258.0" height="36" rx="10" fill="#a3e635"/>
+<text x="490.0" y="254" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">60% Bruno · 2 people</text>
+<text x="40" y="326" font-family="monospace" font-size="17" fill="#e2f5c4">practical</text>
+<rect x="220" y="302" width="258.0" height="36" rx="10" fill="#a3e635"/>
+<text x="490.0" y="326" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">60% Bruno · 1 people</text>
+<text x="40" y="398" font-family="monospace" font-size="17" fill="#e2f5c4">social</text>
+<rect x="220" y="374" width="344.0" height="36" rx="10" fill="#a3e635"/>
+<text x="576.0" y="398" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">80% Ana · 2 people</text>
+</svg>
