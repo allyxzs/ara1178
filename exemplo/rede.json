@@ -1,0 +1,58 @@
+{
+  "needs": [
+    {
+      "area": "emotional",
+      "urgency": 8
+    },
+    {
+      "area": "practical",
+      "urgency": 6
+    },
+    {
+      "area": "work",
+      "urgency": 7
+    },
+    {
+      "area": "health",
+      "urgency": 9
+    },
+    {
+      "area": "social",
+      "urgency": 5
+    }
+  ],
+  "supports": [
+    {
+      "name": "Ana",
+      "availability": 8,
+      "areas": [
+        "emotional",
+        "social"
+      ]
+    },
+    {
+      "name": "Bruno",
+      "availability": 6,
+      "areas": [
+        "practical",
+        "work"
+      ]
+    },
+    {
+      "name": "Carla",
+      "availability": 7,
+      "areas": [
+        "emotional",
+        "health"
+      ]
+    },
+    {
+      "name": "Diego",
+      "availability": 4,
+      "areas": [
+        "work",
+        "social"
+      ]
+    }
+  ]
+}
